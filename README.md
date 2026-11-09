@@ -1,0 +1,1 @@
+In this repo we mainly talk about Typescript. We solve all the problems with our Typescript knowledge. The problems include topics like interface, type aliases, type narrowing, Generics, Union etc. And also we cover some problem related to OOP and Promiss in Typescript 
