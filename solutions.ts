@@ -7,7 +7,7 @@ function multiplyValue(num: number, multiplier: number = 2): number {
 function processInput(inputValue: string | number | boolean): string | number {
   if (typeof inputValue === "string") {
     const trimInputValue = inputValue.trim();
-    return trimInputValue.toLocaleLowerCase();
+    return trimInputValue.toLowerCase();
   } else if (typeof inputValue === "number") {
     return inputValue * 10;
   } else {
@@ -24,7 +24,7 @@ function formatCoordinate(
 
 
 function concatenateArrays<T>(...arrays: T[][]): T[] {
-  let singleArray: T[] = [];
+  const singleArray: T[] = [];
   arrays.forEach((array) => {
     array.forEach((i) => {
       singleArray.push(i);
@@ -54,8 +54,8 @@ function getPopularCourses(
 
 
 function pluckValues<T, K extends keyof T>(itmes: T[], key: K): T[K][] {
-  const result = itmes.map((item) => {
-    return item[key];
+  const result = itmes.map((items) => {
+    return items[key];
   });
   return result;
 }
@@ -66,7 +66,7 @@ class Employee {
     protected name: string,
     private baseSalary: number,
   ) {}
-  getDetails() {
+  getDetails():string {
     return `Employee: ${this.name}, Base Salary: ${this.baseSalary}`;
   }
 }
@@ -79,7 +79,7 @@ class Manager extends Employee {
   ) {
     super(name, baseSalary);
   }
-  getRoleInfo() {
+  getRoleInfo():string {
     return `Manager of ${this.department}: ${this.name}`;
   }
 }
