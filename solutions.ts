@@ -90,7 +90,7 @@ async function validateAgeAsync(age: number): Promise<string> {
     if (age >= 18) {
       setTimeout(() => {
         resolve("Access Granted");
-      }, 10000);
+      }, 1000);
     } else {
       reject(new Error("Access Denied: Must be 18 or older"));
     }
